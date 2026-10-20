@@ -1,1 +1,1 @@
-window.__INTAKE__ = {"speaking": 0, "speaking_latest": "", "vocab": 0};
+window.__INTAKE__ = {"speaking": 0, "speaking_latest": "", "vocab": 210};

@@ -14,7 +14,7 @@ Re-run any time to refresh after adding/renaming files.
 import os, re, html, urllib.parse, datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-AH = os.path.join(HERE, "all_html")
+AH = os.path.join(os.path.dirname(HERE), "all_html")
 OUT = os.path.join(AH, "all.html")
 
 SKIP = {"all.html", "index.html"}
